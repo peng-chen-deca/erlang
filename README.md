@@ -2,6 +2,21 @@
 
 这是一个用于学习 Erlang 编程语言的个人代码仓库，主要记录学习过程中的代码示例、知识点和实践项目。
 
+具体的学习节奏、练习和验收标准见 [学习计划](LEARNING_PLAN.md)。代码和笔记按以下目录存放：
+
+```plaintext
+├── README.md
+├── LEARNING_PLAN.md
+├── 01-basics/           # 基础语法
+├── 02-data-types/       # 数据类型
+├── 03-functions/        # 函数与递归
+├── 04-concurrency/      # 并发与进程
+├── 05-message-passing/  # 消息通信
+├── 06-otp/              # OTP 框架
+├── 07-distributed/      # 分布式编程
+└── 08-projects/         # 实践项目
+```
+
 学习重点不仅是掌握 Erlang 的基础语法，还包括理解它在高并发、高可用和分布式系统中的设计思想，为后续阅读和维护游戏服务器项目做准备。
 
 ## 学习目标
